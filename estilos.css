@@ -1,0 +1,395 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+.titulo {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.5rem;
+    color: #ffffff;
+    text-align: center;
+    padding: 0.5em;
+    background-color: #004080;
+}
+
+nav {
+    background-color: #ffffff;
+    padding: 0;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+
+.logo {
+   width: 13rem;
+   margin-left: 1rem;
+}
+
+.menu {
+    display: flex;
+    background-color: #ffffff;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    margin: 0%;
+    padding: 0;
+}
+
+.menu ul li { 
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #000000; 
+    cursor: pointer;
+    transition: color 0.3s;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+.menu ul li:hover {
+    background-color: #52a7fcb3; 
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.iconos-menu {
+    display: flex;
+    gap: 1rem;
+    margin-right:3rem;
+}
+
+.iconos-menu button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width:3rem;
+    transition: transform 0.3s;
+} 
+
+.iconos-menu button:hover {
+    transform: scale(1.1);
+}
+
+.iconos-menu button img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+#menu-toggle { display: none; }
+.menu_btn { display: none; width: 3rem; cursor: pointer; margin-right:2rem; }
+
+/* === Banners === */
+.banner {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 80vh;
+    background-size: cover;
+    background-position: center;
+}
+
+#banner-1 { background-image: url('img/banner-1.PNG'); }
+#banner-2 { background-image: url('img/stock-photo-closeup-banner-shot-of-business-man-hands-using-app-holding-smartphone-cellphone-at-office-building-2464782871.jpg'); }
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+}
+.banner-content {
+    position: relative;
+    max-width: 68rem;
+    text-align: left;
+    z-index: 1;
+    padding-left: 3rem;
+    padding-top: 6rem;
+}
+
+.banner-content h1 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.banner-content p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: #fff;
+}
+
+.banner-content a {
+    display: inline-block;
+    background: #fff;
+    color: #000;
+    padding: 0.8rem 1.6rem;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.banner-content a:hover {
+    background: #52a7fcb3; 
+    color: #fff;
+}
+
+/* === Productos y servicios === */
+.productos-servicios {
+    padding: 0;
+    background-color: #f9f9f9;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.productos-servicios h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    color: #004080;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    margin-top: 30px;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.producto {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.producto .servicio-imagen {
+    width: 80px;
+    height: 80px;
+    margin: 1rem;
+    flex-shrink: 0;
+}
+
+.producto .servicio-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.producto h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #004080;
+}
+
+.producto p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    color: #666;
+    text-align: left;
+}
+
+/* === Videos === */
+.videos-proceso {
+    padding: 1rem;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.videos-proceso h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    color: #004080;
+    margin-bottom: 20px;
+}
+
+.videos-cont {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap; /* ✅ ahora es responsive */
+    justify-content: center;
+    padding: 10px;
+}
+
+.video {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+    max-width: 500px;
+    flex: 1 1 300px;
+}
+
+.video:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.video iframe {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    aspect-ratio: 16/9; /* ✅ mantiene proporción */
+    border-radius: 8px;
+}
+
+.video a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    color: #004080;
+    text-decoration: none;
+    font-weight: bold;
+    margin:0  1rem;
+}
+
+.video p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9rem;
+    color: #666;
+    text-align: left;
+    margin: 0 1rem;
+}
+
+/* === Footer === */
+footer {
+    background-color: #004080;
+    color: white;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-column {
+    flex: 1 1 180px;
+    margin: 10px;
+    min-width: 150px;
+}
+
+.footer-column h4 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #1a75ff;
+    padding-bottom: 5px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer-phone {
+    background-color: #1a75ff;
+    padding: 15px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer-icon {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.footer-icon::before {
+    content: "";
+    margin-right: 8px;
+    font-size: 20px;
+}
+
+/* === Responsive === */
+@media screen and (max-width: 1000px) {
+    nav { 
+        flex-wrap: wrap; 
+    }
+
+    .menu_btn { 
+        display: block; 
+        color: #000000; 
+    }
+
+    .menu {
+        width: 100%;
+        flex-direction: column;
+        display: none;
+        background-color: #fff;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .menu li {
+        text-align: center;
+        padding: 0.8em 0;
+        width: 100%;
+    }
+
+    #menu-toggle:checked + .menu_btn + .menu { 
+        display: flex; 
+    }
+
+    .iconos-menu {
+        margin: 1rem auto;
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .banner-content h1 { font-size: 2.5rem; }
+    .banner-content p { font-size: 1rem; }
+    .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
